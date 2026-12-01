@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sync</title>
+    <link rel="stylesheet" href="style.css?v=1" />
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="head">
+        <img src="../icon.svg" alt="" class="logo" />
+        <div>
+          <h1>Sync</h1>
+          <p class="sub">Share boards and work on them live with your team.</p>
+        </div>
+      </header>
+
+      <section class="card" id="account"></section>
+
+      <section class="card">
+        <h2>What Sync does</h2>
+        <ul class="facts">
+          <li><b>Board</b> uses your account to share a board: you get an invite code, your team joins with it, and everyone edits the same board live, AI agents included.</li>
+          <li>You sign in with GitHub. Vice never sees your password, and only your public GitHub name and avatar are sent to the server.</li>
+          <li>Everything still works offline; changes merge when you are back online.</li>
+        </ul>
+      </section>
+
+      <details class="card advanced">
+        <summary>Server</summary>
+        <p class="hint">By default Sync uses the HeavyWorks server. Teams can run their own vice-sync server (see its README) and enter its address here.</p>
+        <div class="row">
+          <input id="server" type="url" spellcheck="false" />
+          <button class="btn" id="saveServer">Use this server</button>
+          <button class="btn ghost" id="resetServer">Default</button>
+        </div>
+        <div class="row"><button class="btn ghost" id="check">Check connection</button><span id="checkResult" class="hint"></span></div>
+      </details>
+    </main>
+    <div id="toast" class="toast" hidden></div>
+    <script src="app.js?v=1"></script>
+  </body>
+</html>

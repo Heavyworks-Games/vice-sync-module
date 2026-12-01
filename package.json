@@ -1,0 +1,11 @@
+{
+  "name": "vice-sync-module",
+  "version": "0.1.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "description": "Sync module for Vice: HeavyWorks account (GitHub sign-in) used by Board for shared boards.",
+  "author": "HeavyWorks Games",
+  "main": "backend.js",
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" }
+}

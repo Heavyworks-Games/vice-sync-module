@@ -1,0 +1,21 @@
+{
+  "id": "sync",
+  "name": "Sync",
+  "version": "0.1.0",
+  "description": "Your HeavyWorks account in Vice: sign in with GitHub to share boards and work on them live with your team.",
+  "author": "HeavyWorks Games",
+  "icon": "icon.svg",
+  "repository": "https://github.com/Heavyworks-Games/vice-sync-module",
+  "backend": "backend.js",
+  "backgroundStart": true,
+  "ui": {
+    "entry": "ui/index.html",
+    "title": "Sync"
+  },
+  "permissions": [
+    "shell"
+  ],
+  "engines": {
+    "vice": ">=0.1.0"
+  }
+}
